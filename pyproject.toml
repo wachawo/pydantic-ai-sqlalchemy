@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydantic-ai-memory"
+version = "0.0.0"
+description = "Memory backend for pydantic-ai agents. Part of the pydantic-ai-toolkits collection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "wachawo" }]
+keywords = ["pydantic", "pydantic-ai", "memory", "llm", "agents"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage      = "https://github.com/wachawo/pydantic-ai-memory"
+Repository    = "https://github.com/wachawo/pydantic-ai-memory"
+Issues        = "https://github.com/wachawo/pydantic-ai-memory/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pydantic_ai_memory = ["py.typed"]
