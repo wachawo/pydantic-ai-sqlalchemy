@@ -1,6 +1,6 @@
 # pydantic-ai-sqlalchemy
 
-Alias for [pydantic-ai-sql](https://github.com/wachawo/pydantic-ai-sql). This project is included in [pydantic-ai-toolbox](https://github.com/wachawo/pydantic-ai-toolbox/blob/main/docs/SQL.md).
+This project is included in [pydantic-ai-toolbox](https://github.com/wachawo/pydantic-ai-toolbox/blob/main/docs/SQL.md).
 
 ## Install
 
